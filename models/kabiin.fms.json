@@ -1,0 +1,764 @@
+{
+  "Meta": {
+    "Name": "Akustiliste kabiinide tehas",
+    "Version": 1
+  },
+  "Scale": 250,
+  "Layout": {
+    "Dim": {
+      "X": 17,
+      "Y": 9
+    },
+    "Cells": [
+      {
+        "X": 4,
+        "Y": 0,
+        "T": "MachToolDown",
+        "N": 1
+      },
+      {
+        "X": 4,
+        "Y": 1,
+        "T": "InOutBuf",
+        "N": 1
+      },
+      {
+        "X": 6,
+        "Y": 0,
+        "T": "MachToolDown",
+        "N": 2
+      },
+      {
+        "X": 6,
+        "Y": 1,
+        "T": "InOutBuf",
+        "N": 2
+      },
+      {
+        "X": 8,
+        "Y": 0,
+        "T": "MachToolDown",
+        "N": 3
+      },
+      {
+        "X": 8,
+        "Y": 1,
+        "T": "InOutBuf",
+        "N": 3
+      },
+      {
+        "X": 10,
+        "Y": 0,
+        "T": "MachToolDown",
+        "N": 4
+      },
+      {
+        "X": 10,
+        "Y": 1,
+        "T": "InOutBuf",
+        "N": 4
+      },
+      {
+        "X": 2,
+        "Y": 2,
+        "T": "ArcSE",
+        "N": 1
+      },
+      {
+        "X": 3,
+        "Y": 2,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "E"
+      },
+      {
+        "X": 4,
+        "Y": 2,
+        "T": "TeeN",
+        "N": 1
+      },
+      {
+        "X": 5,
+        "Y": 2,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "E"
+      },
+      {
+        "X": 6,
+        "Y": 2,
+        "T": "TeeN",
+        "N": 1
+      },
+      {
+        "X": 7,
+        "Y": 2,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "E"
+      },
+      {
+        "X": 8,
+        "Y": 2,
+        "T": "TeeN",
+        "N": 1
+      },
+      {
+        "X": 9,
+        "Y": 2,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "E"
+      },
+      {
+        "X": 10,
+        "Y": 2,
+        "T": "TeeN",
+        "N": 1
+      },
+      {
+        "X": 11,
+        "Y": 2,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "E"
+      },
+      {
+        "X": 12,
+        "Y": 2,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "E"
+      },
+      {
+        "X": 13,
+        "Y": 2,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "E"
+      },
+      {
+        "X": 14,
+        "Y": 2,
+        "T": "ArcSW",
+        "N": 1
+      },
+      {
+        "X": 14,
+        "Y": 3,
+        "T": "VertTr",
+        "N": 1,
+        "Dir": "S"
+      },
+      {
+        "X": 14,
+        "Y": 4,
+        "T": "VertTr",
+        "N": 1,
+        "Dir": "S"
+      },
+      {
+        "X": 14,
+        "Y": 5,
+        "T": "VertTr",
+        "N": 1,
+        "Dir": "S"
+      },
+      {
+        "X": 14,
+        "Y": 6,
+        "T": "ArcNW",
+        "N": 1
+      },
+      {
+        "X": 3,
+        "Y": 6,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "W"
+      },
+      {
+        "X": 4,
+        "Y": 6,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "W"
+      },
+      {
+        "X": 5,
+        "Y": 6,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "W"
+      },
+      {
+        "X": 6,
+        "Y": 6,
+        "T": "TeeS",
+        "N": 1
+      },
+      {
+        "X": 7,
+        "Y": 6,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "W"
+      },
+      {
+        "X": 8,
+        "Y": 6,
+        "T": "TeeS",
+        "N": 1
+      },
+      {
+        "X": 9,
+        "Y": 6,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "W"
+      },
+      {
+        "X": 10,
+        "Y": 6,
+        "T": "TeeS",
+        "N": 1
+      },
+      {
+        "X": 11,
+        "Y": 6,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "W"
+      },
+      {
+        "X": 12,
+        "Y": 6,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "W"
+      },
+      {
+        "X": 13,
+        "Y": 6,
+        "T": "HorTr",
+        "N": 1,
+        "Dir": "W"
+      },
+      {
+        "X": 2,
+        "Y": 6,
+        "T": "ArcNE",
+        "N": 1
+      },
+      {
+        "X": 10,
+        "Y": 7,
+        "T": "InOutBuf",
+        "N": 5
+      },
+      {
+        "X": 10,
+        "Y": 8,
+        "T": "MachToolUp",
+        "N": 5
+      },
+      {
+        "X": 8,
+        "Y": 7,
+        "T": "VertTr",
+        "Dot": true
+      },
+      {
+        "X": 8,
+        "Y": 8,
+        "T": "ToCS"
+      },
+      {
+        "X": 6,
+        "Y": 7,
+        "T": "VertTr",
+        "Dot": true
+      },
+      {
+        "X": 6,
+        "Y": 8,
+        "T": "SysOut"
+      },
+      {
+        "X": 2,
+        "Y": 5,
+        "T": "VertTr",
+        "N": 1,
+        "Dir": "N"
+      },
+      {
+        "X": 2,
+        "Y": 4,
+        "T": "TeeW",
+        "N": 1
+      },
+      {
+        "X": 2,
+        "Y": 3,
+        "T": "VertTr",
+        "N": 1,
+        "Dir": "N"
+      },
+      {
+        "X": 1,
+        "Y": 4,
+        "T": "HorTr",
+        "Dot": true
+      },
+      {
+        "X": 0,
+        "Y": 4,
+        "T": "FromCS"
+      }
+    ]
+  },
+  "EdgeLengths": [
+    {
+      "Cells": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "Length": 3000
+    },
+    {
+      "Cells": [
+        [
+          5,
+          2
+        ]
+      ],
+      "Length": 500
+    },
+    {
+      "Cells": [
+        [
+          7,
+          2
+        ]
+      ],
+      "Length": 500
+    },
+    {
+      "Cells": [
+        [
+          9,
+          2
+        ]
+      ],
+      "Length": 500
+    },
+    {
+      "Cells": [
+        [
+          11,
+          2
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "Length": 5000
+    },
+    {
+      "Cells": [
+        [
+          9,
+          6
+        ]
+      ],
+      "Length": 200
+    },
+    {
+      "Cells": [
+        [
+          7,
+          6
+        ]
+      ],
+      "Length": 200
+    },
+    {
+      "Cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "Length": 4600
+    }
+  ],
+  "Tracks": [
+    {
+      "Name": "Kärud",
+      "Mode": "Discrete",
+      "Carts": 4,
+      "PlacesPerCart": 1,
+      "Speed": 16.67,
+      "LoadTime": 120,
+      "AccessTime": 0
+    }
+  ],
+  "Machines": [
+    {
+      "Name": "K1",
+      "Model": "koostamise töökoht",
+      "LoadTime": 60,
+      "SetupTime": 600,
+      "Ops": [
+        "koostamine (lagi)",
+        "koostamine (esisein)",
+        "koostamine (tagasein)",
+        "koostamine (külgsein V)",
+        "koostamine (külgsein P)",
+        "koostamine (põrand)"
+      ]
+    },
+    {
+      "Name": "K2",
+      "Model": "koostamise töökoht",
+      "LoadTime": 60,
+      "SetupTime": 600,
+      "Ops": [
+        "koostamine (lagi)",
+        "koostamine (esisein)",
+        "koostamine (tagasein)",
+        "koostamine (külgsein V)",
+        "koostamine (külgsein P)",
+        "koostamine (põrand)"
+      ]
+    },
+    {
+      "Name": "K3",
+      "Model": "koostamise töökoht",
+      "LoadTime": 60,
+      "SetupTime": 600,
+      "Ops": [
+        "koostamine (lagi)",
+        "koostamine (esisein)",
+        "koostamine (tagasein)",
+        "koostamine (külgsein V)",
+        "koostamine (külgsein P)",
+        "koostamine (põrand)"
+      ]
+    },
+    {
+      "Name": "K4",
+      "Model": "koostamise töökoht",
+      "LoadTime": 60,
+      "SetupTime": 600,
+      "Ops": [
+        "koostamine (lagi)",
+        "koostamine (esisein)",
+        "koostamine (tagasein)",
+        "koostamine (külgsein V)",
+        "koostamine (külgsein P)",
+        "koostamine (põrand)"
+      ]
+    },
+    {
+      "Name": "LK",
+      "Model": "lõppkoostamine",
+      "LoadTime": 60,
+      "SetupTime": 0,
+      "Ops": [
+        "lõppkoostamine"
+      ]
+    }
+  ],
+  "Buffers": [
+    {
+      "Capacity": 2,
+      "Discipline": "FIFO",
+      "LoadTime": 0
+    },
+    {
+      "Capacity": 2,
+      "Discipline": "FIFO",
+      "LoadTime": 0
+    },
+    {
+      "Capacity": 2,
+      "Discipline": "FIFO",
+      "LoadTime": 0
+    },
+    {
+      "Capacity": 2,
+      "Discipline": "FIFO",
+      "LoadTime": 0
+    },
+    {
+      "Capacity": 6,
+      "Discipline": "FIFO",
+      "LoadTime": 0
+    }
+  ],
+  "Storage": {
+    "Capacity": 80,
+    "LoadTime": 0
+  },
+  "Workpieces": [
+    {
+      "Name": "Lagi (kabiin)",
+      "Priority": 1,
+      "Batch": 3,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (lagi)",
+              "Mean": 1500,
+              "Dev": 150
+            },
+            {
+              "Op": "lõppkoostamine",
+              "Mean": 1200,
+              "Dev": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Lagi (tarne)",
+      "Priority": 1,
+      "Batch": 7,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (lagi)",
+              "Mean": 1500,
+              "Dev": 150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Esisein (kabiin)",
+      "Priority": 1,
+      "Batch": 3,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (esisein)",
+              "Mean": 2400,
+              "Dev": 240
+            },
+            {
+              "Op": "lõppkoostamine",
+              "Mean": 1200,
+              "Dev": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Esisein (tarne)",
+      "Priority": 1,
+      "Batch": 7,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (esisein)",
+              "Mean": 2400,
+              "Dev": 240
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Tagasein (kabiin)",
+      "Priority": 1,
+      "Batch": 3,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (tagasein)",
+              "Mean": 2100,
+              "Dev": 210
+            },
+            {
+              "Op": "lõppkoostamine",
+              "Mean": 1200,
+              "Dev": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Tagasein (tarne)",
+      "Priority": 1,
+      "Batch": 7,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (tagasein)",
+              "Mean": 2100,
+              "Dev": 210
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Külgsein V (kabiin)",
+      "Priority": 1,
+      "Batch": 3,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (külgsein V)",
+              "Mean": 1500,
+              "Dev": 150
+            },
+            {
+              "Op": "lõppkoostamine",
+              "Mean": 1200,
+              "Dev": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Külgsein V (tarne)",
+      "Priority": 1,
+      "Batch": 7,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (külgsein V)",
+              "Mean": 1500,
+              "Dev": 150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Külgsein P (kabiin)",
+      "Priority": 1,
+      "Batch": 3,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (külgsein P)",
+              "Mean": 1500,
+              "Dev": 150
+            },
+            {
+              "Op": "lõppkoostamine",
+              "Mean": 1200,
+              "Dev": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Külgsein P (tarne)",
+      "Priority": 1,
+      "Batch": 7,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (külgsein P)",
+              "Mean": 1500,
+              "Dev": 150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Põrand (kabiin)",
+      "Priority": 1,
+      "Batch": 3,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (põrand)",
+              "Mean": 1500,
+              "Dev": 150
+            },
+            {
+              "Op": "lõppkoostamine",
+              "Mean": 1200,
+              "Dev": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Põrand (tarne)",
+      "Priority": 1,
+      "Batch": 7,
+      "Routes": [
+        {
+          "Priority": 1,
+          "Ops": [
+            {
+              "Op": "koostamine (põrand)",
+              "Mean": 1500,
+              "Dev": 150
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "Sim": {
+    "Seed": 1,
+    "Duration": 57600,
+    "Kl": 0.6,
+    "StallTime": 900,
+    "Distribution": "Triangular",
+    "EndMode": "Order",
+    "OrderSequence": "Batch"
+  }
+}

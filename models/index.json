@@ -5,5 +5,6 @@
   { "File": "kinnitus.fms.json", "Name": "Kinnitustehas (poldid ja mutrid)" },
   { "File": "allhange.fms.json", "Name": "Allhanketehas (CNC-töötlus)" },
   { "File": "reduktor.fms.json", "Name": "Reduktori FMS (AGV-d ja rikked)" },
-  { "File": "mootor.fms.json", "Name": "Mootoriosade tehas (32 pinki)" }
+  { "File": "mootor.fms.json", "Name": "Mootoriosade tehas (32 pinki)" },
+  { "File": "kabiin.fms.json", "Name": "Akustiliste kabiinide tehas" }
 ]
