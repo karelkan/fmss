@@ -15,6 +15,7 @@ Simulaatori tegelik mõte on aru saada, mis tootmissüsteemis mida mõjutab. Sii
 | K4 | partii suurus, tüüpide järjekord ja häälestusaeg ↔ läbilaskevõime | tehtud 2026-11-18 |
 | K5 | rikete muster sama käideldavusega; seemnete arv | tehtud 2026-11-18 |
 | K6 | puhvri distsipliin FIFO / FILO / RANDOM ↔ tsükliaja jaotus | tehtud 2026-11-18 |
+| K7 | kabiinitehas: transport, töökohtade jaotus, häälestus, päeva kogus ↔ tellimuse täitmise aeg ja koormus | tehtud 2026-12-06 |
 
 ---
 
@@ -588,6 +589,128 @@ Ummikuid ega parkimisi ei olnud, invariandid (seeme 1) olid korras.
 
 ---
 
+## K7. Akustiliste kabiinide tehas: transport, töökohtade jaotus, häälestus, päeva kogus
+
+### Küsimus ja hüpotees
+
+Näidis `models/kabiin.fms.json` (VALIDEERIMINE.md etapp 14) on päris ettevõtte kirjelduse järgi: 4 koostamise töökohta (K1–K4), lõppkoostamine (LK), 4 käru ühesuunalisel ringil 10 m/min. Ettevõtte eesmärk: 8–10 kabiini 8 h tööpäevas, töökohad ühtlaselt ~80 % tootliku ajaga, tsükliaeg minimaalne.
+
+Küsimused:
+- Kui palju piirab transport ja mis on odavaim parandus (kiirus või kärud)?
+- Kas töökohtade spetsialiseerimine ühtlustab koormuse?
+- Kui palju maksab tüübivahetuse häälestus (10 min)?
+- Mitu kabiini mahub 8 tunnisse?
+
+Hüpotees:
+- Kiirus mõjub rohkem kui kärude arv.
+- 1-2-1 jaotus on universaalsest halvem; tasakaalus jaotus on võrdne või parem, sest häälestusi on vähem.
+- Partii järjest võidab igal häälestusel > 0.
+- Praeguse transpordiga mahub 8 tunnisse ~7 kabiini, kiiremaga ~8.
+
+### Seaded
+
+| | |
+|---|---|
+| Mudel | Akustiliste kabiinide tehas (näidis): tellimus 10 kabiini = 60 paneeli (3 lõppkoostamisega + 7 tarnet), Partii järjest, `Kl` 0,6, ülempiir 16 h |
+| K7a | kärude kiirus 10 / 15 / 20 / 30 m/min × kärusid 2…6 |
+| K7b | töökohtade jaotus (allpool) × Segamini / Partii järjest |
+| K7c | häälestus tüübi vahetusel 0 / 5 / 10 / 20 / 30 min × Segamini / Partii järjest |
+| K7d | tellimus 6…12 kabiini (lõppkoostamisega `round(0,3 · n)`) × kiirus 10 / 20 m/min |
+| Mõõdik | tellimuse täitmise aeg (h); K tootlik aeg = töötlemise osa (ettevõtte „tootlik aeg“), häälestus, iga K eraldi; tsükliaeg |
+
+K7b jaotused (operatsioonid töökohal):
+
+| Jaotus | K1 | K2 | K3 | K4 |
+|---|---|---|---|---|
+| Universaalne (näidis) | kõik | kõik | kõik | kõik |
+| 1-2-1 | lagi | seinad (4) | seinad (4) | põrand |
+| Tasakaalus | lagi, külgsein V | esisein, külgseinad | tagasein, külgseinad | põrand, külgsein P |
+| Paarid | lagi, põrand, külgseinad | lagi, põrand, külgseinad | esi- ja tagasein | esi- ja tagasein |
+
+### Tulemused
+
+Kokku 520 jooksu (52 varianti × 10 seemet): ummikuid ega parkimisi ei olnud, invariandid (seeme 1) olid korras. Tellimus täideti kõigis variantides peale ühe (K7c, Segamini, häälestus 30 min – ei valminud 16 h jooksul).
+
+#### K7a. Transport
+
+![K7a transport](katsed/k7_transport.svg)
+
+| kärusid | 10 m/min | 15 m/min | 20 m/min | 30 m/min |
+|---|---|---|---|---|
+| 2 | **14,02** (13,36–15,00) | **11,29** (10,88–11,69) | **10,10** (9,89–10,29) | **9,50** (9,36–9,60) |
+| 3 | **11,39** (11,01–11,62) | **9,88** (9,75–10,04) | **9,56** (9,43–9,66) | **9,43** (9,35–9,53) |
+| 4 (näidis) | **10,67** (10,35–11,00) | **9,67** (9,61–9,73) | **9,51** (9,37–9,63) | **9,40** (9,29–9,49) |
+| 5 | **10,27** (9,90–10,60) | **9,57** (9,47–9,76) | **9,47** (9,39–9,55) | **9,35** (9,28–9,43) |
+| 6 | **10,31** (9,92–10,67) | **9,49** (9,41–9,61) | **9,44** (9,34–9,53) | **9,34** (9,25–9,42) |
+
+Tellimuse täitmise aeg, h. K tootlik aeg kasvab 69 %-lt (4 käru, 10 m/min) 77–78 %-ni (≥ 15 m/min); häälestus 9–11 %.
+
+#### K7b. Töökohtade jaotus
+
+![K7b jaotus](katsed/k7_jaotus.svg)
+
+| jaotus | järjekord | aeg, h | K tootlik | K1 / K2 / K3 / K4 | häälestus | tsükliaeg, min |
+|---|---|---|---|---|---|---|
+| Universaalne | Segamini | **11,32** (11,11–11,45) | 64 % | 64 / 63 / 65 / 66 % | 21 % | 143 |
+| Universaalne | Partii järjest | **10,67** (10,35–11,00) | 69 % | 69 / 68 / 70 / 68 % | 9 % | 138 |
+| 1-2-1 | Segamini | **15,18** (15,04–15,34) | 48 % | 27 / 69 / 69 / 27 % | 12 % | 184 |
+| 1-2-1 | Partii järjest | **14,95** (14,51–15,29) | 49 % | 28 / 70 / 70 / 28 % | 3 % | 184 |
+| Tasakaalus | Segamini | **11,15** (10,88–11,39) | 66 % | 61 / 73 / 65 / 63 % | 13 % | 140 |
+| Tasakaalus | Partii järjest | **15,56** (15,44–15,72) | 47 % | 46 / 58 / 42 / 42 % | 2 % | 181 |
+| Paarid | Segamini | **13,10** (12,93–13,27) | 56 % | 63 / 64 / 51 / 44 % | 17 % | 159 |
+| Paarid | Partii järjest | **12,56** (12,37–12,74) | 58 % | 67 / 66 / 50 / 50 % | 4 % | 158 |
+
+#### K7c. Häälestus
+
+![K7c häälestus](katsed/k7_haalestus.svg)
+
+| häälestus | Segamini: aeg, h | K tootlik | häälestus | Partii järjest: aeg, h | K tootlik | häälestus |
+|---|---|---|---|---|---|---|
+| 0 | **10,05** (9,80–10,36) | 73 % | 0 % | **10,02** (9,78–10,33) | 73 % | 0 % |
+| 5 min | **10,42** (10,26–10,58) | 70 % | 11 % | **10,16** (9,99–10,59) | 72 % | 5 % |
+| 10 min (näidis) | **11,32** (11,11–11,45) | 64 % | 21 % | **10,67** (10,35–11,00) | 69 % | 9 % |
+| 20 min | **13,68** (13,39–13,85) | 53 % | 36 % | **11,45** (11,29–11,72) | 64 % | 17 % |
+| 30 min | ei valminud 16 h-ga (10/10) | 45 % | 47 % | **12,38** (12,10–12,57) | 59 % | 24 % |
+
+#### K7d. Päeva kogus
+
+![K7d päeva kogus](katsed/k7_kogus.svg)
+
+| kabiine (LK-ga) | 10 m/min: aeg, h | K tootlik | häälestus | 20 m/min: aeg, h | K tootlik | häälestus |
+|---|---|---|---|---|---|---|
+| 6 (2) | **7,16** (6,92–7,41) | 61 % | 14 % | **6,48** (6,32–6,58) | 68 % | 15 % |
+| 7 (2) | **7,95** (7,76–8,06) | 64 % | 13 % | **7,17** (7,12–7,25) | 71 % | 14 % |
+| 8 (2) | **8,78** (8,58–8,98) | 67 % | 11 % | **7,96** (7,84–8,05) | 73 % | 13 % |
+| 9 (3) | **9,85** (9,65–10,24) | 67 % | 10 % | **8,88** (8,76–8,99) | 74 % | 11 % |
+| 10 (3) | **10,67** (10,35–11,00) | 69 % | 9 % | **9,51** (9,37–9,63) | 77 % | 11 % |
+| 11 (3) | **11,43** (11,27–11,62) | 70 % | 9 % | **10,23** (10,13–10,30) | 79 % | 10 % |
+| 12 (4) | **12,55** (12,33–12,89) | 70 % | 8 % | **11,30** (11,20–11,42) | 78 % | 9 % |
+
+### Järeldused
+
+1. **Transport on kitsaskoht ja kiirus mõjub rohkem kui kärude arv.** 4 käruga kiirus 10 → 15 m/min annab 10,67 → 9,67 h (−9 %); 4 → 6 käru 10 m/min juures ainult 10,31 h (−3 %). Üle 15–20 m/min ja 3+ käru on kasu alla 1 % – siis piiravad töökohad (K tootlik 77–78 %, ülejäänu häälestus ja laadimine). Kärusid on 4 piisavalt; 2 käruga on aeglane transport selgelt kitsas (14 h). Hüpotees kehtib.
+2. **Spetsialiseerimine teeb asja halvemaks.** 1-2-1: K2–K3 teevad kõik seinad (70 %), K1 ja K4 seisavad (27–28 %), tellimus 15 h (+40 %) – nagu käsitsi arvutus näitas (VALIDEERIMINE.md etapp 14). Universaalne töökoht ühtlustab koormuse ise (64–70 %, vahe ≤ 2 %), sest Planner saadab paneeli vabale töökohale.
+3. **Spetsialiseerimine ja Partii järjest koos on halvim** (Tasakaalus 15,6 h vs Segaminiga 11,2 h). Partii järjest toob korraga sisse ühte tüüpi; seda oskavad teha ainult osa töökohti ja teised seisavad (sama mehhanism mis K4 järeldus 1). Tasakaalus jaotus koos Segaminiga on universaalsega võrdne (11,15 vs 11,32 h), aga mitte parem kui universaalne + Partii järjest (10,67 h). Hüpotees „tasakaalus on võrdne või parem“ kehtib ainult Segaminiga.
+4. **Partii järjest võidab igal häälestusel > 0** ja vahe kasvab häälestusega: 5 min −2 %, 10 min −6 %, 20 min −16 %; 30 min juures Segamini ei jõua 16 h-ga valmis (47 % ajast häälestus). Ka 10 min häälestus maksab Segaminiga 21 % töökoha ajast, sest tüüp vahetub peaaegu iga paneeli järel. Hüpotees kehtib.
+5. **8 tunnisse mahub praeguse transpordiga 7 kabiini (7,95 h), 20 m/min transpordiga 8 kabiini (7,96 h).** Ettevõtte eesmärgi alumine piir (8) on saavutatav kiirema transpordiga; 10 kabiini 8 tunnisse ei mahu (ka 20 m/min: 9,5 h). Hüpotees kehtib.
+6. **„~80 % tootliku ajaga“ on 8 h tellimuse juures piiril.** 8 kabiini, 20 m/min: K tootlik 73 %, häälestus 13 %, rakendatus kokku 91 %. Töökoha ajast ~4 % on laadimine. 80 % tootlikku aega annaks häälestuse vähendamine (K7c: häälestus 0 → tootlik 73 % ka 10 m/min juures) koos kiirema transpordiga.
+
+**Tarkvara vigu K7 ei leidnud.**
+
+### Mida see EI kontrolli
+
+- Kabiini komplekti ootamist lõppkoostamises (T-27): LK töötleb paneele eraldi, kabiini valmimise aeg on lihtsustatud.
+- Pooleli paneeli üleviimist teise töökohta (T-28) ja kärusid, mis saavad üksteisest mööda (T-29) – päris tehases on transport tõenäoliselt vähem kitsas.
+- Tööaegade vastavust tehasele (paneelide ajad on hinnatud mõõtude järgi).
+- Partii suurust Kellani-režiimis (vahekord 30 / 70 nõuab tellimust; T-31).
+
+### Edasi (katsete ideed, mitte arendus)
+
+- K7e: universaalne jaotus, aga eelistatud töökoht (nt seinad enne K2–K3-le) – vajab Planneri reeglit (T-8).
+- K7f: häälestuse vähendamine (SMED) vs kiirem transport – kumb on odavam 8 kabiini saavutamiseks.
+
+---
+
 ## Kokkuvõte
 
 | Katse | Peamine tulemus |
@@ -598,5 +721,6 @@ Ummikuid ega parkimisi ei olnud, invariandid (seeme 1) olid korras.
 | K4 partiid | Näidiste häälestusaegadega on Segamini parim. Partiid võidavad alles ~6× pikema häälestusega. |
 | K5 rikked | Pikad rikked suurendavad hajuvust. Sagedased lühikesed teevad rohkem kahju, sest rike = praak. Riketega mudelis on ±2 % jaoks vaja 15–25 seemet. |
 | K6 distsipliin | Läbilaskevõime ei muutu. FILO teeb pikimad tsükliajad 2–3 korda pikemaks. |
+| K7 kabiinitehas | Transport on kitsaskoht, kiirus mõjub rohkem kui kärud. Spetsialiseerimine on halvem kui universaalsed töökohad (eriti koos Partii järjest). 8 h-sse mahub 7 kabiini, 20 m/min transpordiga 8. |
 
-Kokku 3020 simulatsiooni, kõik invariandid korras. **Tarkvara 1.5 vigu katsed ei leidnud.**
+Kokku 3540 simulatsiooni, kõik invariandid korras. **Tarkvara 1.5 vigu katsed ei leidnud.**

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="420" fill="#fff"/>
+<text x="64" y="24" font-size="16" font-weight="bold" fill="#222">K7a. Kabiinitehas: transpordi kiirus ja kärude arv (10 kabiini)</text>
+<line x1="64" y1="41" x2="82" y2="41" stroke="#1f6fd1" stroke-width="2.5"/><text x="88" y="45" font-size="12" fill="#666">2 käru</text><line x1="152" y1="41" x2="170" y2="41" stroke="#d1342f" stroke-width="2.5"/><text x="176" y="45" font-size="12" fill="#666">3 käru</text><line x1="240" y1="41" x2="258" y2="41" stroke="#2a9d5c" stroke-width="2.5"/><text x="264" y="45" font-size="12" fill="#666">4 käru</text><line x1="328" y1="41" x2="346" y2="41" stroke="#e08a00" stroke-width="2.5"/><text x="352" y="45" font-size="12" fill="#666">5 käru</text><line x1="416" y1="41" x2="434" y2="41" stroke="#7a4cc2" stroke-width="2.5"/><text x="440" y="45" font-size="12" fill="#666">6 käru</text>
+<line x1="64" y1="364" x2="724" y2="364" stroke="#e3e3e3"/><text x="56" y="368" font-size="11" text-anchor="end" fill="#666">8</text>
+<line x1="64" y1="321.14285714285717" x2="724" y2="321.14285714285717" stroke="#e3e3e3"/><text x="56" y="325.14285714285717" font-size="11" text-anchor="end" fill="#666">9</text>
+<line x1="64" y1="278.2857142857143" x2="724" y2="278.2857142857143" stroke="#e3e3e3"/><text x="56" y="282.2857142857143" font-size="11" text-anchor="end" fill="#666">10</text>
+<line x1="64" y1="235.42857142857144" x2="724" y2="235.42857142857144" stroke="#e3e3e3"/><text x="56" y="239.42857142857144" font-size="11" text-anchor="end" fill="#666">11</text>
+<line x1="64" y1="192.57142857142858" x2="724" y2="192.57142857142858" stroke="#e3e3e3"/><text x="56" y="196.57142857142858" font-size="11" text-anchor="end" fill="#666">12</text>
+<line x1="64" y1="149.71428571428572" x2="724" y2="149.71428571428572" stroke="#e3e3e3"/><text x="56" y="153.71428571428572" font-size="11" text-anchor="end" fill="#666">13</text>
+<line x1="64" y1="106.85714285714289" x2="724" y2="106.85714285714289" stroke="#e3e3e3"/><text x="56" y="110.85714285714289" font-size="11" text-anchor="end" fill="#666">14</text>
+<line x1="64" y1="64" x2="724" y2="64" stroke="#e3e3e3"/><text x="56" y="68" font-size="11" text-anchor="end" fill="#666">15</text>
+<text x="16" y="214" font-size="12" fill="#444" text-anchor="middle" transform="rotate(-90 16 214)">tellimuse täitmise aeg, h</text>
+<text x="394" y="408" font-size="12" fill="#444" text-anchor="middle">kärude kiirus, m/min</text>
+<line x1="84" y1="364" x2="84" y2="368" stroke="#666"/><text x="84" y="382" font-size="11" text-anchor="middle" fill="#666">10</text>
+<line x1="239" y1="364" x2="239" y2="368" stroke="#666"/><text x="239" y="382" font-size="11" text-anchor="middle" fill="#666">15</text>
+<line x1="394" y1="364" x2="394" y2="368" stroke="#666"/><text x="394" y="382" font-size="11" text-anchor="middle" fill="#666">20</text>
+<line x1="704" y1="364" x2="704" y2="368" stroke="#666"/><text x="704" y="382" font-size="11" text-anchor="middle" fill="#666">30</text>
+<line x1="64" y1="364" x2="724" y2="364" stroke="#888" stroke-dasharray="6 4"/><text x="720" y="358" font-size="11" text-anchor="end" fill="#666">8 h</text>
+<polyline fill="none" stroke="#1f6fd1" stroke-width="2.5" points="84,106.01547619047619 239,222.87380952380954 394,274.0857142857143 704,299.6797619047619"/>
+<line x1="84" y1="134.22619047619045" x2="84" y2="64.09523809523813" stroke="#1f6fd1" stroke-opacity="0.5"/><circle cx="84" cy="106.01547619047619" r="3" fill="#1f6fd1"/>
+<line x1="239" y1="240.57142857142856" x2="239" y2="206.0119047619048" stroke="#1f6fd1" stroke-opacity="0.5"/><circle cx="239" cy="222.87380952380954" r="3" fill="#1f6fd1"/>
+<line x1="394" y1="283.1071428571429" x2="394" y2="265.89285714285717" stroke="#1f6fd1" stroke-opacity="0.5"/><circle cx="394" cy="274.0857142857143" r="3" fill="#1f6fd1"/>
+<line x1="704" y1="305.54761904761904" x2="704" y2="295.3095238095238" stroke="#1f6fd1" stroke-opacity="0.5"/><circle cx="704" cy="299.6797619047619" r="3" fill="#1f6fd1"/>
+<polyline fill="none" stroke="#d1342f" stroke-width="2.5" points="84,218.81904761904767 239,283.2357142857143 394,297.1797619047619 704,302.86071428571427"/>
+<line x1="84" y1="234.8095238095238" x2="84" y2="208.74999999999997" stroke="#d1342f" stroke-opacity="0.5"/><circle cx="84" cy="218.81904761904767" r="3" fill="#d1342f"/>
+<line x1="239" y1="288.9642857142858" x2="239" y2="276.44047619047615" stroke="#d1342f" stroke-opacity="0.5"/><circle cx="239" cy="283.2357142857143" r="3" fill="#d1342f"/>
+<line x1="394" y1="302.64285714285717" x2="394" y2="292.79761904761904" stroke="#d1342f" stroke-opacity="0.5"/><circle cx="394" cy="297.1797619047619" r="3" fill="#d1342f"/>
+<line x1="704" y1="306.0238095238095" x2="704" y2="298.26190476190476" stroke="#d1342f" stroke-opacity="0.5"/><circle cx="704" cy="302.86071428571427" r="3" fill="#d1342f"/>
+<polyline fill="none" stroke="#2a9d5c" stroke-width="2.5" points="84,249.47619047619054 239,292.3333333333333 394,299.30952380952385 704,303.89285714285717"/>
+<line x1="84" y1="263.3928571428571" x2="84" y2="235.33333333333331" stroke="#2a9d5c" stroke-opacity="0.5"/><circle cx="84" cy="249.47619047619054" r="3" fill="#2a9d5c"/>
+<line x1="239" y1="294.94047619047615" x2="239" y2="289.86904761904765" stroke="#2a9d5c" stroke-opacity="0.5"/><circle cx="239" cy="292.3333333333333" r="3" fill="#2a9d5c"/>
+<line x1="394" y1="305.11904761904765" x2="394" y2="294.2261904761905" stroke="#2a9d5c" stroke-opacity="0.5"/><circle cx="394" cy="299.30952380952385" r="3" fill="#2a9d5c"/>
+<line x1="704" y1="308.75" x2="704" y2="300.05952380952385" stroke="#2a9d5c" stroke-opacity="0.5"/><circle cx="704" cy="303.89285714285717" r="3" fill="#2a9d5c"/>
+<polyline fill="none" stroke="#e08a00" stroke-width="2.5" points="84,266.6952380952381 239,296.6095238095238 394,301.1464285714285 704,306.05238095238093"/>
+<line x1="84" y1="282.66666666666663" x2="84" y2="252.52380952380952" stroke="#e08a00" stroke-opacity="0.5"/><circle cx="84" cy="266.6952380952381" r="3" fill="#e08a00"/>
+<line x1="239" y1="301.07142857142856" x2="239" y2="288.60714285714283" stroke="#e08a00" stroke-opacity="0.5"/><circle cx="239" cy="296.6095238095238" r="3" fill="#e08a00"/>
+<line x1="394" y1="304.39285714285717" x2="394" y2="297.6547619047619" stroke="#e08a00" stroke-opacity="0.5"/><circle cx="394" cy="301.1464285714285" r="3" fill="#e08a00"/>
+<line x1="704" y1="309.3214285714286" x2="704" y2="302.6190476190476" stroke="#e08a00" stroke-opacity="0.5"/><circle cx="704" cy="306.05238095238093" r="3" fill="#e08a00"/>
+<polyline fill="none" stroke="#7a4cc2" stroke-width="2.5" points="84,264.91428571428565 239,299.94523809523804 394,302.3559523809523 704,306.4178571428572"/>
+<line x1="84" y1="281.6309523809524" x2="84" y2="249.67857142857142" stroke="#7a4cc2" stroke-opacity="0.5"/><circle cx="84" cy="264.91428571428565" r="3" fill="#7a4cc2"/>
+<line x1="239" y1="303.4404761904762" x2="239" y2="295.0476190476191" stroke="#7a4cc2" stroke-opacity="0.5"/><circle cx="239" cy="299.94523809523804" r="3" fill="#7a4cc2"/>
+<line x1="394" y1="306.7619047619048" x2="394" y2="298.2738095238095" stroke="#7a4cc2" stroke-opacity="0.5"/><circle cx="394" cy="302.3559523809523" r="3" fill="#7a4cc2"/>
+<line x1="704" y1="310.59523809523813" x2="704" y2="303.2023809523809" stroke="#7a4cc2" stroke-opacity="0.5"/><circle cx="704" cy="306.4178571428572" r="3" fill="#7a4cc2"/>
+</svg>

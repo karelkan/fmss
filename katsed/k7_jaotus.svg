@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="420" fill="#fff"/>
+<text x="64" y="24" font-size="16" font-weight="bold" fill="#222">K7b. Kabiinitehas: töökohtade jaotus ja järjekord (10 kabiini)</text>
+<line x1="64" y1="41" x2="82" y2="41" stroke="#1f6fd1" stroke-width="2.5"/><text x="88" y="45" font-size="12" fill="#666">Segamini</text><line x1="166" y1="41" x2="184" y2="41" stroke="#d1342f" stroke-width="2.5"/><text x="190" y="45" font-size="12" fill="#666">Partii järjest</text>
+<line x1="64" y1="364" x2="724" y2="364" stroke="#e3e3e3"/><text x="56" y="368" font-size="11" text-anchor="end" fill="#666">0</text>
+<line x1="64" y1="289" x2="724" y2="289" stroke="#e3e3e3"/><text x="56" y="293" font-size="11" text-anchor="end" fill="#666">4</text>
+<line x1="64" y1="214" x2="724" y2="214" stroke="#e3e3e3"/><text x="56" y="218" font-size="11" text-anchor="end" fill="#666">8</text>
+<line x1="64" y1="139" x2="724" y2="139" stroke="#e3e3e3"/><text x="56" y="143" font-size="11" text-anchor="end" fill="#666">12</text>
+<line x1="64" y1="64" x2="724" y2="64" stroke="#e3e3e3"/><text x="56" y="68" font-size="11" text-anchor="end" fill="#666">16</text>
+<text x="16" y="214" font-size="12" fill="#444" text-anchor="middle" transform="rotate(-90 16 214)">tellimuse täitmise aeg, h</text>
+<text x="394" y="408" font-size="12" fill="#444" text-anchor="middle">töökohtade jaotus</text>
+<text x="146.5" y="382" font-size="12" text-anchor="middle" fill="#444">Universaalne</text>
+<rect x="106.5" y="151.725" width="38" height="212.275" fill="#1f6fd1" fill-opacity="0.8"/><line x1="125.5" y1="155.74479166666666" x2="125.5" y2="149.28645833333331" stroke="#222"/><text x="125.5" y="143.28645833333331" font-size="11" text-anchor="middle" fill="#222">11,3</text>
+<rect x="148.5" y="163.89583333333337" width="38" height="200.10416666666663" fill="#d1342f" fill-opacity="0.8"/><line x1="167.5" y1="169.984375" x2="167.5" y2="157.70833333333331" stroke="#222"/><text x="167.5" y="151.70833333333331" font-size="11" text-anchor="middle" fill="#222">10,7</text>
+<text x="311.5" y="382" font-size="12" text-anchor="middle" fill="#444">1-2-1</text>
+<rect x="271.5" y="79.37239583333331" width="38" height="284.6276041666667" fill="#1f6fd1" fill-opacity="0.8"/><line x1="290.5" y1="82.02083333333331" x2="290.5" y2="76.32291666666669" stroke="#222"/><text x="290.5" y="70.32291666666669" font-size="11" text-anchor="middle" fill="#222">15,2</text>
+<rect x="313.5" y="83.67239583333338" width="38" height="280.3276041666666" fill="#d1342f" fill-opacity="0.8"/><line x1="332.5" y1="91.96354166666669" x2="332.5" y2="77.22395833333331" stroke="#222"/><text x="332.5" y="71.22395833333331" font-size="11" text-anchor="middle" fill="#222">15</text>
+<text x="476.5" y="382" font-size="12" text-anchor="middle" fill="#444">Tasakaalus</text>
+<rect x="436.5" y="154.91041666666666" width="38" height="209.08958333333334" fill="#1f6fd1" fill-opacity="0.8"/><line x1="455.5" y1="159.97395833333334" x2="455.5" y2="150.44270833333334" stroke="#222"/><text x="455.5" y="144.44270833333334" font-size="11" text-anchor="middle" fill="#222">11,2</text>
+<rect x="478.5" y="72.29583333333335" width="38" height="291.70416666666665" fill="#d1342f" fill-opacity="0.8"/><line x1="497.5" y1="74.43229166666669" x2="497.5" y2="69.16666666666669" stroke="#222"/><text x="497.5" y="63.166666666666686" font-size="11" text-anchor="middle" fill="#222">15,6</text>
+<text x="641.5" y="382" font-size="12" text-anchor="middle" fill="#444">Paarid</text>
+<rect x="601.5" y="118.29062500000003" width="38" height="245.70937499999997" fill="#1f6fd1" fill-opacity="0.8"/><line x1="620.5" y1="121.52604166666669" x2="620.5" y2="115.16145833333331" stroke="#222"/><text x="620.5" y="109.16145833333331" font-size="11" text-anchor="middle" fill="#222">13,1</text>
+<rect x="643.5" y="128.51041666666666" width="38" height="235.48958333333334" fill="#d1342f" fill-opacity="0.8"/><line x1="662.5" y1="132.08854166666666" x2="662.5" y2="125.16666666666666" stroke="#222"/><text x="662.5" y="119.16666666666666" font-size="11" text-anchor="middle" fill="#222">12,6</text>
+</svg>

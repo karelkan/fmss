@@ -239,6 +239,11 @@ Koht: V2 etapp (osa 7), **hiljem** (2.x või edasi) või **otsustada**.
 | T-24 | `LayoutSvg` joonistab kaare suunanoole lahtri keskele (rajast kõrvale) | VALIDEERIMINE 12b leid 5 | etapp 7 | ootel |
 | T-25 | Kaasaegse juhtriba olekurida lühendatakse mitme raja või rikete korral („..“) – V2 uues liideses ei tohi korduda | VALIDEERIMINE 7c, 8; dok 11.2 | etapp 6a | ootel |
 | T-26 | Versiooni 2 dokumentatsioon (dokumentatsioon 1.1 kirjeldab tarkvara 1.5) | kasutaja otsus 2026-11-15 | etapp 7 | ootel |
+| T-27 | Koostamise operatsioon: mitu detaili (komplekt) → üks toode; pink ootab, kuni komplekt on koos (kabiinitehases lõppkoostamine: 6 paneeli → kabiin; praegu iga paneel eraldi 20 min) | etapp 14 (Akustiliste kabiinide tehas) | otsustada | ootel |
+| T-28 | Pooleli detaili üleviimine teise pinki koormuse ühtlustamiseks (kabiinitehases nooled K ↔ K); praegu jääb järgmine operatsioon alati samasse pinki, kui see oskab | etapp 14 | otsustada | ootel |
+| T-29 | Kärud, mis saavad üksteisest mööda (inimese lükatud käru, vaba liikumine); praegu ootavad kärud ühesuunalisel ringil eesoleva laadimise taga (~14 % ajast) – seotud T-1, T-21 | etapp 14 | hiljem | ootel |
+| T-30 | Töötajad eraldi ressursina (töökoht ≠ inimene, ühised töötajad pinkide vahel) | etapp 14 | hiljem | ootel |
+| T-31 | Sissetoomine kindlas vahekorras ilma partiideta (Segamini toob kõiki tüüpe võrdselt; vahekord 1 : 4 : 1 või 30 / 70 tuleb praegu ainult eraldi tüüpide, tellimuse või Partii järjest abil) – seotud T-8 | etapp 14 | otsustada | ootel |
 
 ## 9. Allikad
 

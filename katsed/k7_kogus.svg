@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="420" fill="#fff"/>
+<text x="64" y="24" font-size="16" font-weight="bold" fill="#222">K7d. Kabiinitehas: päeva tellimus ja tellimuse täitmise aeg</text>
+<line x1="64" y1="41" x2="82" y2="41" stroke="#1f6fd1" stroke-width="2.5"/><text x="88" y="45" font-size="12" fill="#666">10 m/min (praegu)</text><line x1="229" y1="41" x2="247" y2="41" stroke="#d1342f" stroke-width="2.5"/><text x="253" y="45" font-size="12" fill="#666">20 m/min</text>
+<line x1="64" y1="364" x2="724" y2="364" stroke="#e3e3e3"/><text x="56" y="368" font-size="11" text-anchor="end" fill="#666">6</text>
+<line x1="64" y1="321.14285714285717" x2="724" y2="321.14285714285717" stroke="#e3e3e3"/><text x="56" y="325.14285714285717" font-size="11" text-anchor="end" fill="#666">7</text>
+<line x1="64" y1="278.2857142857143" x2="724" y2="278.2857142857143" stroke="#e3e3e3"/><text x="56" y="282.2857142857143" font-size="11" text-anchor="end" fill="#666">8</text>
+<line x1="64" y1="235.42857142857144" x2="724" y2="235.42857142857144" stroke="#e3e3e3"/><text x="56" y="239.42857142857144" font-size="11" text-anchor="end" fill="#666">9</text>
+<line x1="64" y1="192.57142857142858" x2="724" y2="192.57142857142858" stroke="#e3e3e3"/><text x="56" y="196.57142857142858" font-size="11" text-anchor="end" fill="#666">10</text>
+<line x1="64" y1="149.71428571428572" x2="724" y2="149.71428571428572" stroke="#e3e3e3"/><text x="56" y="153.71428571428572" font-size="11" text-anchor="end" fill="#666">11</text>
+<line x1="64" y1="106.85714285714289" x2="724" y2="106.85714285714289" stroke="#e3e3e3"/><text x="56" y="110.85714285714289" font-size="11" text-anchor="end" fill="#666">12</text>
+<line x1="64" y1="64" x2="724" y2="64" stroke="#e3e3e3"/><text x="56" y="68" font-size="11" text-anchor="end" fill="#666">13</text>
+<text x="16" y="214" font-size="12" fill="#444" text-anchor="middle" transform="rotate(-90 16 214)">tellimuse täitmise aeg, h</text>
+<text x="394" y="408" font-size="12" fill="#444" text-anchor="middle">kabiine tellimuses (30 % lõppkoostamisega)</text>
+<line x1="84" y1="364" x2="84" y2="368" stroke="#666"/><text x="84" y="382" font-size="11" text-anchor="middle" fill="#666">6</text>
+<line x1="187.33333333333331" y1="364" x2="187.33333333333331" y2="368" stroke="#666"/><text x="187.33333333333331" y="382" font-size="11" text-anchor="middle" fill="#666">7</text>
+<line x1="290.66666666666663" y1="364" x2="290.66666666666663" y2="368" stroke="#666"/><text x="290.66666666666663" y="382" font-size="11" text-anchor="middle" fill="#666">8</text>
+<line x1="394" y1="364" x2="394" y2="368" stroke="#666"/><text x="394" y="382" font-size="11" text-anchor="middle" fill="#666">9</text>
+<line x1="497.3333333333333" y1="364" x2="497.3333333333333" y2="368" stroke="#666"/><text x="497.3333333333333" y="382" font-size="11" text-anchor="middle" fill="#666">10</text>
+<line x1="600.6666666666667" y1="364" x2="600.6666666666667" y2="368" stroke="#666"/><text x="600.6666666666667" y="382" font-size="11" text-anchor="middle" fill="#666">11</text>
+<line x1="704" y1="364" x2="704" y2="368" stroke="#666"/><text x="704" y="382" font-size="11" text-anchor="middle" fill="#666">12</text>
+<line x1="64" y1="278.2857142857143" x2="724" y2="278.2857142857143" stroke="#888" stroke-dasharray="6 4"/><text x="720" y="272.2857142857143" font-size="11" text-anchor="end" fill="#666">tööpäev 8 h</text>
+<polyline fill="none" stroke="#1f6fd1" stroke-width="2.5" points="84,314.4666666666667 187.33333333333331,280.3202380952381 290.66666666666663,244.7452380952381 394,199.07619047619048 497.3333333333333,163.76190476190484 600.6666666666667,131.31785714285715 704,83.28452380952388"/>
+<line x1="84" y1="324.6309523809524" x2="84" y2="303.7142857142857" stroke="#1f6fd1" stroke-opacity="0.5"/><circle cx="84" cy="314.4666666666667" r="3" fill="#1f6fd1"/>
+<line x1="187.33333333333331" y1="288.42857142857144" x2="187.33333333333331" y2="275.8214285714286" stroke="#1f6fd1" stroke-opacity="0.5"/><circle cx="187.33333333333331" cy="280.3202380952381" r="3" fill="#1f6fd1"/>
+<line x1="290.66666666666663" y1="253.61904761904765" x2="290.66666666666663" y2="236.39285714285717" stroke="#1f6fd1" stroke-opacity="0.5"/><circle cx="290.66666666666663" cy="244.7452380952381" r="3" fill="#1f6fd1"/>
+<line x1="394" y1="207.4404761904762" x2="394" y2="182.13095238095238" stroke="#1f6fd1" stroke-opacity="0.5"/><circle cx="394" cy="199.07619047619048" r="3" fill="#1f6fd1"/>
+<line x1="497.3333333333333" y1="177.67857142857142" x2="497.3333333333333" y2="149.6190476190476" stroke="#1f6fd1" stroke-opacity="0.5"/><circle cx="497.3333333333333" cy="163.76190476190484" r="3" fill="#1f6fd1"/>
+<line x1="600.6666666666667" y1="138.35714285714283" x2="600.6666666666667" y2="123.26190476190473" stroke="#1f6fd1" stroke-opacity="0.5"/><circle cx="600.6666666666667" cy="131.31785714285715" r="3" fill="#1f6fd1"/>
+<line x1="704" y1="92.51190476190476" x2="704" y2="68.76190476190476" stroke="#1f6fd1" stroke-opacity="0.5"/><circle cx="704" cy="83.28452380952388" r="3" fill="#1f6fd1"/>
+<polyline fill="none" stroke="#d1342f" stroke-width="2.5" points="84,343.46190476190475 187.33333333333331,314.0321428571429 290.66666666666663,280.2083333333333 394,240.57976190476188 497.3333333333333,213.5952380952381 600.6666666666667,182.75952380952376 704,136.75119047619054"/>
+<line x1="84" y1="350.29761904761904" x2="84" y2="339.01190476190476" stroke="#d1342f" stroke-opacity="0.5"/><circle cx="84" cy="343.46190476190475" r="3" fill="#d1342f"/>
+<line x1="187.33333333333331" y1="315.89285714285717" x2="187.33333333333331" y2="310.6190476190476" stroke="#d1342f" stroke-opacity="0.5"/><circle cx="187.33333333333331" cy="314.0321428571429" r="3" fill="#d1342f"/>
+<line x1="290.66666666666663" y1="284.9642857142857" x2="290.66666666666663" y2="276.3095238095238" stroke="#d1342f" stroke-opacity="0.5"/><circle cx="290.66666666666663" cy="280.2083333333333" r="3" fill="#d1342f"/>
+<line x1="394" y1="245.7023809523809" x2="394" y2="235.67857142857142" stroke="#d1342f" stroke-opacity="0.5"/><circle cx="394" cy="240.57976190476188" r="3" fill="#d1342f"/>
+<line x1="497.3333333333333" y1="219.40476190476193" x2="497.3333333333333" y2="208.5119047619048" stroke="#d1342f" stroke-opacity="0.5"/><circle cx="497.3333333333333" cy="213.5952380952381" r="3" fill="#d1342f"/>
+<line x1="600.6666666666667" y1="187.20238095238096" x2="600.6666666666667" y2="179.89285714285717" stroke="#d1342f" stroke-opacity="0.5"/><circle cx="600.6666666666667" cy="182.75952380952376" r="3" fill="#d1342f"/>
+<line x1="704" y1="141.22619047619048" x2="704" y2="131.6071428571429" stroke="#d1342f" stroke-opacity="0.5"/><circle cx="704" cy="136.75119047619054" r="3" fill="#d1342f"/>
+</svg>

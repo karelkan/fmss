@@ -903,3 +903,85 @@ Konnektorid: A ↔ C 3, B ↔ C 3, C ↔ D 5 (paralleelsed). 16 tüüpi: silindr
 **Brauseris** (no-store server): Load-nimekirjas „Mootoriosade tehas (32 pinki)“; redaktoris „kontroll korras“; animaator mõlemas välimuses (kaasaegne kerib ja suumib, mudel ei mahu tervikuna ekraanile); EGA kokkuvõte (M → lõpp) on 19 real, nupud nähtaval, rida „konnektoreid 11, ülekandeid kokku 379“.
 
 **Mida see EI kontrolli:** `/v1/` saiti enne tag'i `v1.5` – näidis tuleb `main`-ist, kood tag'ist, seega push ja tag `v1.5` tuleb teha koos (muidu näitaks `/v1/` uut näidist 1.4 koodiga, mille EGA kokkuvõte ei mahu).
+
+# Etapp 14: Akustiliste kabiinide tehas (tarkvara 1.5)
+
+Kaheksas näidis `models/kabiin.fms.json` (commit `695a9e6`, nimekirjas `models/index.json`) – päris ettevõtte kirjelduse järgi. Erinevalt varasematest näidistest ei ole see tehtud avalike allikate ja hinnangute põhjal, vaid **ettevõtte esindaja suulise kirjelduse ja joonise** järgi (andmed 2026-12-03). Mudelifail tehti ajutise generaatoriga; repos on ainult tulemus. Tarkvara 1.5, koodi ei muudetud; `npm test` 225/225 (uus L4-test).
+
+## Tehas ja andmed
+
+Ettevõte toodab akustilisi kabiine. Kabiin pannakse kokku sandwichpaneelidest: **lagi, 4 erinevat seina (sh uksega esisein) ja põrand**. Paneeli koostamine: põhi → villamaterjal → küljed → vineer kruvitakse peale; üks töökoht teeb paneeli algusest lõpuni. Komponendid on komponentide laos, väikedetailid (kruvid, hinged) on töökohtade juures ette toodud.
+
+| Mis | Andmed (suuline kirjeldus) | Mudelis |
+|---|---|---|
+| koostamise töökohad | 4, igaüks võib teha kõiki paneele; spetsialiseerimine (1 lagi, 2 külg, 1 põrand) on võimalik, praegu ei spetsialiseerita | K1–K4 universaalsed, operatsioon `koostamine (<paneel>)` |
+| koostamise aeg | ~30 min paneeli kohta | **hinnang mõõtude järgi**: esisein (2,5 × 2,5 m, uks) 40 min, tagasein (2,5 × 2,5) 35 min, külgseinad, lagi, põrand (1,2 × 2,5) 25 min; kabiin kokku 175 min; ± 10 %, kolmnurkne |
+| tüübi vahetus | ~10 min | `SetupTime` 600 s (häälestus operatsiooni nime vahetusel) |
+| lõppkoostamine | ~2 h kabiini kohta, 1 kabiin korraga, ~30 % kabiinidest (lähedased tarned); ülejäänud tarnitakse paneelidena | LK: 20 min paneeli kohta (lihtsustus, vt leid 1) |
+| transport | 4 käru, 1 paneel kärul, 10 m/min, peale- ja mahalaadimine 2 min | diskreetne rada, ühesuunaline ring, 4 käru, 16,67 cm/s, `LoadTime` 120 s |
+| kaugused | ladu → töökohad ~30 m, töökohtade vahe ~5 m, töökohad → lõppkoostamine ~50 m, lõppkoostamine → ladu ~50 m | metrokaart (`EdgeLengths`): 30 / 5 / 5 / 5 / 50 / 2 / 2 / 46 m, ring 145 m |
+| tööpäev, eesmärk | 8 h; 8–10 kabiini päevas; töökohad ühtlaselt ~80 % koormatud, tsükliaeg minimaalne | tellimus 10 kabiini (3 lõppkoostamisega + 7 tarnet), ülempiir 16 h |
+
+Muud mudeli väärtused on **hinnangud**: töökohale laadimine 60 s, puhvrid K-de juures 2 kohta, LK juures 6, valmisladu (`ToCS`) 80 kohta, `Kl` 0,6, `Scale` 250.
+
+## Mudel
+
+Ruudustik 17 × 9. Ring päripäeva: komponentide ladu (`FromCS`) vasakul, K1–K4 ülemisel real, lõppkoostamine (LK), valmisladu (`ToCS`) ja väljund (`SysOut`) alumisel real. Ring läbib kõiki töökohti, nii et transport on võimalik iga kahe töökoha vahel (kirjelduse nooled K ↔ K); kahesuunalist ringi ei tehtud (T-1).
+
+**12 tüüpi**: iga paneel kahes variandis – „(kabiin)“: koostamine → lõppkoostamine → väljund; „(tarne)“: koostamine → väljund. Neli seina on eraldi tüübid ka päriselt; nii tuleb vahekord 1 lagi : 4 seina : 1 põrand tüüpide arvust. Tellimus: kabiini tüüpidel `Batch` 3, tarne tüüpidel 7 → 60 paneeli. Vaikimisi `Sim.EndMode` = Partiid lõpuni, `Sim.OrderSequence` = Partii järjest.
+
+## Tulemused (seemned 1–10, invariandid igal sekundil kõigil seemnetel – ummikuid ja parkimisi 0)
+
+| Variant | Aeg / valmis | K töötlemine | K häälestus | K rakendatus | LK | tsükliaeg |
+|---|---|---|---|---|---|---|
+| **tellimus 10 kabiini, Partii järjest** (näidis) | **10,67 h** (10,35–11,00), 60 / 60 | 69 % | 9 % | 83 % | 62 % | 138 min |
+| tellimus 10 kabiini, Segamini | 11,32 h (11,11–11,45) | 64 % | 21 % | 90 % | 59 % | 143 min |
+| tellimus 8 kabiini (2 + 6), Partii järjest | 8,78 h (8,58–8,98) | 67 % | 11 % | 83 % | 50 % | 139 min |
+| Kellani 8 h, Partii järjest | 40,2 paneeli (40–41) ≈ 6,7 kabiini | 74 % | 10 % | 89 % | 58 % | 144 min |
+| Kellani 8 h, Segamini | 36,3 paneeli (36–37) ≈ 6,0 kabiini | 65 % | 23 % | 93 % | 83 %* | 154 min |
+| Tehas tühjaks (8 h + lõpetamine), Partii järjest | lõpp 10,49 h, kokku 54 paneeli | 74 % | 10 % | 89 % | 58 % | 141 min |
+
+\* Segamini toob kõiki tüüpe võrdselt (11c leid 2, DISAIN.md 20.2), seega läheb lõppkoostamisse 50 % paneelidest, mitte 30 % – Kellani + Segamini ei vasta tehase vahekorrale (T-31).
+
+Käru: koormaga 34 %, tühjalt ~37 %, laadib ~12 %, ootab tsooni taga ~15 % (eesoleva käru laadimine). Arvutusaeg 8 h ~0,3 s.
+
+**Käsitsi arvutatud ülempiir.** Paneel keskmiselt 1750 s = 29,2 min + töökohale laadimine 2 × 60 s → **31,2 min**.
+
+| Küsimus | Arvutus | Tulemus | Simulatsioon |
+|---|---|---|---|
+| 10 kabiini (60 paneeli) | 60 × 31,2 / 4 = 468 min K kohta + häälestus Partii järjest ~6 × 10 min | ≥ **8,8 h** | 10,67 h |
+| 8 kabiini (48 paneeli) | 48 × 31,2 / 4 = 374 min = **78 %** 8 h-st | eesmärk „8 kabiini, ~80 %“ on arvutuslikult piiril | 8,78 h |
+| 8 h, Segamini | tüüp vahetub peaaegu iga paneeli järel: 31,2 + 10 = 41,2 min → 4 × 480 / 41,2 | ≤ 46,6 paneeli ≈ 7,8 kabiini | 36,3 paneeli |
+| spetsialiseeritud 1-2-1 | seinad (40 + 35 + 25 + 25 + 4 × 2) / 2 töökohta = 66,5 min kabiini kohta K2–K3-l; lagi, põrand 27 min | ≤ 7,2 kabiini 8 h, K1 ja K4 ~40 % | (katse) |
+| transport | 60 paneeli × (2 laadimist × 2 min + sõit ~145 m / 10 m/min ≈ 14,5 min) / 4 käru | ~280 min käru kohta (~43 % 10,7 h-st) | koormaga + laadib ~46 % |
+
+Simulatsioon jääb ülempiiri alla. Vahe (~1,9 h) on seletatav: kärud ootavad ühesuunalisel ringil üksteise taga ja paneel ootab töökoha juures käru (tsükliajast ootamine 59 %), viimased kabiinipaneelid lõpetatakse LK-s pärast koostamist.
+
+## Kitsaskohad (seemned 1–10, tellimus 10 kabiini, Partii järjest)
+
+| Muudatus | Aeg | Märkus |
+|---|---|---|
+| näidis | 10,67 h | |
+| kiirus 20 m/min | **9,51 h** | K töötlemine 77 %, rakendatus 93 % – suurim mõju |
+| 6 käru | 10,31 h | |
+| 3 käru | 11,39 h | |
+| häälestus 0 | 10,02 h | |
+| K puhver 3 kohta | 10,01 h | |
+| `Kl` 0,4 | 11,21 h | |
+| `Kl` 0,6 → 1,0 | sama | kasvab ainult tsükliaeg (138 → 211 min, Little'i seadus) |
+
+Kitsaskoht on **transport** (aeglane kiirus, kärud ei saa mööduda), teisel kohal tüübivahetuse häälestus. Katsed: KATSED_V1.5.md K7.
+
+## Leiud
+
+1. **Lõppkoostamine on lihtsustatud.** Tarkvaras 1.5 ei ole koostamise operatsiooni (mitu detaili → üks toode); LK töötleb iga kabiinipaneeli eraldi 20 min ega oota, kuni kabiini komplekt on koos. Kabiini valmimise aeg ja LK ooteaeg ei ole usaldusväärsed; töökohtade koormus ja transport on. → T-27.
+2. **Pooleli paneeli üleviimist teise töökohta ei saa modelleerida** – paneel on üks operatsioon; ka tükeldatud operatsioonid jääksid samasse pinki (DISAIN.md 5.2 p 5). Koormus ühtlustub ainult sihtkoha valikuga. → T-28.
+3. **Kärud ei saa üksteisest mööda** (ühesuunaline ring, käru on punkt): ~15 % ajast ootab käru eesoleva laadimise taga. Päriselt lükkavad mehed kärusid vabalt – mudelis on transport tõenäoliselt kitsam. → T-29 (seotud T-1, T-21).
+4. **Töötaja ja töökoht on üks** – ühiseid töötajaid ei saa modelleerida. → T-30.
+5. **Tüüpide vahekord** tuleb ainult eraldi tüüpide, tellimuse või Partii järjest abil; Segamini Kellani-režiimis annab vale vahekorra. → T-31.
+6. **Tüübivahetus on 10 min 30 min töö kohta**: Segamini kaotab sellega ~20 % K ajast; Partii järjest vähendab häälestuse 21 % → 9 % ja tellimuse aega 6 %. K4 tühimikku (partii võidab alles ~6× pikema häälestusega) see mudel ei täida, aga näitab, et ka lühike häälestus maksab, kui tüüp vahetub iga detaili järel.
+7. Vastassuunalist voolu (K2 tühimik) siin ei ole – paneel tehakse ühes töökohas; ummiku vältimine on selles mudelis ainult kulu.
+
+**Brauseris** (no-store server): Load-nimekirjas „Akustiliste kabiinide tehas“ (nimi mahub EGA aknasse); redaktoris „kontroll korras“; animaator mõlemas välimuses (kaasaegne – kogu tehas ühel ekraanil, EGA kerib); EGA kokkuvõte mahub ekraanile, nupud nähtaval; seeme 1: tellimus 60 / 60, aeg 11:00:08 – sama mis Node'is; konsoolis vigu pole.
+
+**Mida see EI kontrolli:** tööaegade vastavust tehasele (paneelide ajad on hinnatud mõõtude järgi, ülejäänu suuline); kabiini tasemel ajakava (leid 1); spetsialiseerimist ja muid variante (KATSED_V1.5.md K7); `/v1/` saiti pärast pushi (mudel `main`-ist, kood tag'ist `v1.5`).
